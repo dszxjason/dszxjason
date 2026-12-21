@@ -50,4 +50,95 @@ Hi, I'm **Jason** 👋 a first-year B.Sc. Data Science student from **Mumbai**. 
 <img src="https://skillicons.dev/icons?i=python,r,postgres,mysql&theme=dark" alt="languages"/>
 
 **📊 Data Analysis & Visualization**<br/>
-<img src="
+<img src="https://skillicons.dev/icons?i=pandas,numpy,sklearn,powerbi,jupyter&theme=dark" alt="data"/><br/>
+<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
+
+**🌐 Web & ML Apps**<br/>
+<img src="https://skillicons.dev/icons?i=flask,fastapi,html,css,js&theme=dark" alt="web"/>
+
+**☁️ Cloud** <sub>(learning)</sub><br/>
+<img src="https://skillicons.dev/icons?i=aws,gcp&theme=dark" alt="cloud"/>
+
+**⚙️ MLOps & DevOps** <sub>(learning)</sub><br/>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,git,github,linux&theme=dark" alt="mlops"/><br/>
+<img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow"/>
+<img src="https://img.shields.io/badge/DVC-945DD6?style=for-the-badge&logo=dvc&logoColor=white" alt="DVC"/>
+
+</div>
+
+<details>
+<summary><b>📚 Skills at a glance</b></summary>
+<br/>
+
+| Area | What I work with |
+|---|---|
+| 🧹 **Data Cleaning & EDA** | pandas, NumPy, feature engineering, messy/dirty data |
+| 🗄️ **SQL** | PostgreSQL, MySQL, joins, CTEs, window functions |
+| 📊 **BI & Dashboards** | Power BI, Tableau, Excel |
+| 🤖 **Machine Learning** | Regression, classification, clustering with scikit-learn |
+| 🌐 **ML Apps** | Flask / FastAPI backends with custom frontends |
+| ✨ **GenAI** | LLM integration (Gemini API) |
+| ☁️ **Cloud** *(learning)* | AWS, Google Cloud |
+| ⚙️ **MLOps** *(learning)* | Docker, MLflow, DVC, GitHub Actions CI/CD, Kubernetes |
+
+</details>
+
+<br/>
+
+## 📈 Daily Contributions
+
+<div align="center">
+
+<img src="https://ghchart.rshah.org/fe428e/dszxjason" alt="contribution chart" width="95%"/>
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=dszxjason&theme=radical&hide_border=true&background=141321&ring=fe428e&fire=f8d847&currStreakLabel=a9fef7&sideLabels=a9fef7&currStreakNum=ffffff&sideNums=ffffff&dates=9a9ab5" alt="streak"/>
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=dszxjason&bg_color=141321&color=a9fef7&line=fe428e&point=f8d847&area=true&hide_border=true" alt="activity graph" width="95%"/>
+
+</div>
+
+<br/>
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="185" src="https://github-readme-stats.vercel.app/api?username=dszxjason&show_icons=true&theme=radical&hide_border=true&bg_color=141321&count_private=true" alt="stats"/>
+<img height="185" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dszxjason&layout=compact&theme=radical&hide_border=true&bg_color=141321" alt="top languages"/>
+
+<br/><br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=dszxjason&theme=radical&no-frame=true&no-bg=true&margin-w=10&row=1&column=7" alt="trophies"/>
+
+</div>
+
+<br/>
+
+## 🎓 Currently
+
+<div align="center">
+
+| | |
+|:--|:--|
+| 🎓 **Studying** | B.Sc. in Data Science (1st year) |
+| 🧪 **Practicing** | End-to-end Data Science & AI · ML modeling on real-world data · GenAI/LLM apps |
+| ⚙️ **Learning** | MLOps, AWS and Google Cloud: taking models from notebook to production |
+| 🏢 **Experience** | Data Analyst Intern at **Crescent Technologies** · AICTE-BharatCares-IBM SkillsBuild (*Data Analytics with AI* virtual internship) |
+| 🎯 **Next goal** | Land a Data / Business Analyst role, then grow into Data Science & AI |
+
+</div>
+
+<br/>
+
+<div align="center">
+
+> 💬 *"Without data, you're just another person with an opinion."* — W. Edwards Deming
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:fe428e,55:302b63,100:0f0c29&height=130&section=footer" width="100%" alt="footer"/>
+
+</div>
