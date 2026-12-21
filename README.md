@@ -1,5 +1,5 @@
 # 💫 About Me:
-Self-built engineer. No roadmap, no shortcuts. I ship, break, and rebuild.<br>College-FYDS<br>
+Self-taught and still building. No mentor, no shortcuts. I learn by shipping, breaking things, and rebuilding.<br>Data Science & AI Student (FYDS)<br>
 
 
 ## 🌐 Socials:
