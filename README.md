@@ -24,7 +24,7 @@
 
 ## ✨ About Me
 
-Hi, I'm **Jason** 👋 a first-year B.Sc. Data Science student from **Mumbai**. **Data Science & AI** is my main field, and I'm completely **self-taught**: I learn everything on my own by building projects. Right now I'm exploring **MLOps and cloud**.
+First-year B.Sc. Data Science student, full-time self-learner. No mentor, no shortcuts — just building real projects in **Data Science, AI & MLOps** and figuring it out as I go.
 
 <div align="center">
 
@@ -32,7 +32,7 @@ Hi, I'm **Jason** 👋 a first-year B.Sc. Data Science student from **Mumbai**. 
 |:--|:--|
 | 🎓 **Education** | B.Sc. in Data Science (1st year) |
 | 📍 **Based in** | Mumbai, India · targeting Mumbai & Bangalore |
-| 💼 **Role** | Data Analyst Intern · Aspiring Data Scientist |
+| 💼 **Role** | Fresher · Data Analyst → Data Scientist |
 | 🧰 **Core stack** | Python · SQL (PostgreSQL) · pandas · Power BI · Tableau |
 | 🌱 **Learning now** | MLOps · AWS · Google Cloud · Docker · CI/CD |
 | 📖 **Learning style** | Self-taught, learning by building |
@@ -96,9 +96,9 @@ Hi, I'm **Jason** 👋 a first-year B.Sc. Data Science student from **Mumbai**. 
 
 <img src="https://streak-stats.demolab.com?user=dszxjason&theme=radical&hide_border=true&background=141321&ring=fe428e&fire=f8d847&currStreakLabel=a9fef7&sideLabels=a9fef7&currStreakNum=ffffff&sideNums=ffffff&dates=9a9ab5" alt="streak"/>
 
-<br/><br/>
+<br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dszxjason&bg_color=141321&color=a9fef7&line=fe428e&point=f8d847&area=true&hide_border=true" alt="activity graph" width="95%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=dszxjason&theme=radical&utcOffset=5.5" alt="productive time"/>
 
 </div>
 
@@ -126,9 +126,10 @@ Hi, I'm **Jason** 👋 a first-year B.Sc. Data Science student from **Mumbai**. 
 | | |
 |:--|:--|
 | 🎓 **Studying** | B.Sc. in Data Science (1st year) |
-| 🧪 **Practicing** | End-to-end Data Science & AI · ML modeling on real-world data · GenAI/LLM apps |
+| 🧪 **Practicing** | Data Science & AI: ML models (regression, classification, clustering), SQL and dashboards on real-world-style data |
 | ⚙️ **Learning** | MLOps, AWS and Google Cloud: taking models from notebook to production |
-| 🏢 **Experience** | Data Analyst Intern at **Crescent Technologies** · AICTE-BharatCares-IBM SkillsBuild (*Data Analytics with AI* virtual internship) |
+| 💼 **Internship** | **Data Analyst Intern** at **Crescent Technologies** |
+| 🏢 **Experience** | AICTE-BharatCares-IBM SkillsBuild, *Data Analytics with AI* virtual internship |
 | 🎯 **Next goal** | Land a Data / Business Analyst role, then grow into Data Science & AI |
 
 </div>
