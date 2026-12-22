@@ -24,7 +24,7 @@
 
 ## ✨ About Me
 
-First-year B.Sc. Data Science student, full-time self-learner. No mentor, no shortcuts — just building real projects in **Data Science, AI & MLOps** and figuring it out as I go.
+First-year B.Sc. Data Science student, full-time self-learner. No mentor, no shortcuts.
 
 <div align="center">
 
